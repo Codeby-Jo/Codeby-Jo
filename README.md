@@ -14,20 +14,20 @@
 
 <br/>
 
-## 👨‍💻 About Me
+##  About Me
 
 I am a passionate software developer dedicated to crafting intelligent, scalable, and responsive web applications. With a strong foundation in Applied AI and full-stack architecture, I thrive on solving complex problems and turning innovative ideas into reality. 
 
-- 💼 **Experience:** Recently completed a one-month internship at **Zaryah Plus** as an **Applied AI Intern**, gaining hands-on experience in building AI-driven solutions.
-- 🤝 **Contributions (This Year):** Actively contributed to **Javyd Labs** and the **Sakinah Matrimony Platform** (a full-stack, secure, and realtime matchmaking engine with advanced KYC validation and NIS Engine integration).
-- ⚙️ **Collaborative Workflow:** Highly experienced in tech-related collaborative environments, specifically mastering Git workflows, version control, and seamlessly resolving complex GitHub merge conflicts.
-- 🚀 Currently building scalable, server-authoritative web applications using **React, Vite, TypeScript, FastAPI, and Firebase**.
-- 💡 Exploring machine learning, NLP, and intelligent workspace tools.
-- 📫 **Let's Connect:** Reach out via [Email](mailto:r.joshuaraja07@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/joshuaraja-r-93627932b).
+-  **Experience:** Recently completed a one-month internship at **Zaryah Plus** as an **Applied AI Intern**, gaining hands-on experience in building AI-driven solutions.
+-  **Contributions (This Year):** Actively contributed to **Javyd Labs** and the **Sakinah Matrimony Platform** (a full-stack, secure, and realtime matchmaking engine with advanced KYC validation and NIS Engine integration).
+-  **Collaborative Workflow:** Highly experienced in tech-related collaborative environments, specifically mastering Git workflows, version control, and seamlessly resolving complex GitHub merge conflicts.
+-  Currently building scalable, server-authoritative web applications using **React, Vite, TypeScript, FastAPI, and Firebase**.
+-  Exploring machine learning, NLP, and intelligent workspace tools.
+-  **Let's Connect:** Reach out via [Email](mailto:r.joshuaraja07@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/joshuaraja-r-93627932b).
 
 ---
 
-## 🛠️ Skills & Tools
+##  Skills & Tools
 
 ### Artificial Intelligence & Data Science
 <p>
@@ -63,23 +63,23 @@ I am a passionate software developer dedicated to crafting intelligent, scalable
 
 ## 🚀 Highlighted Projects & Contributions
 
-### 💍 [Sakinah Matrimony Platform](https://github.com/Codeby-Jo/sakinah) (Full Stack Contribution)
+###  [Sakinah Matrimony Platform](https://github.com/Codeby-Jo/sakinah) (Full Stack Contribution)
 A highly secure, server-authoritative matchmaking platform contributed to this year.
 - **Tech:** React, TypeScript, Vite, FastAPI, Python, Firebase, Render.
 - **Features:** Realtime polling for messaging, complex form validation with KYC standards, and a custom NIS Engine backend integration for robust matchmaking logic.
 - **Workflow:** Actively managed repository merging, version control, and collaborative conflict resolution.
 
-### 🧠 [Persistent-AI-Workspace-Intelligence-Platform](https://github.com/Codeby-Jo/Persistent-AI-Workspace-Intelligence-Platform)
+###  [Persistent-AI-Workspace-Intelligence-Platform](https://github.com/Codeby-Jo/Persistent-AI-Workspace-Intelligence-Platform)
 An enterprise-style AI operational intelligence platform.
 - **Tech:** Python, AI APIs.
 - **Features:** Continuously captures organizational activities, meetings, engineering updates, risks, and HR updates into a centralized AI memory system.
 
-### 📄 [AI-Resume-Screening-System](https://github.com/Codeby-Jo/AI-Resume-Screening-System)
+###  [AI-Resume-Screening-System](https://github.com/Codeby-Jo/AI-Resume-Screening-System)
 An AI-powered application for automated resume ranking and screening.
 - **Tech:** Python, FastAPI, NLP, Sentence Transformers, Machine Learning.
 - **Features:** Ranks resumes intelligently based on job description matching, saving significant HR time.
 
-### 📚 [AI-Study-Assistant](https://github.com/Codeby-Jo/AI-Study-Assistant)
+###  [AI-Study-Assistant](https://github.com/Codeby-Jo/AI-Study-Assistant)
 An intelligent assistant for enhanced study workflows.
 - **Tech:** Python.
 - **Features:** Automates and assists with learning tasks using AI models.
